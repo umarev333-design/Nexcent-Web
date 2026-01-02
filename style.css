@@ -1,0 +1,27 @@
+color{
+    background-color: rgb(76, 175, 79);
+    color: white;
+    padding: 10px;
+}
+
+#hero-heading{
+    color: rgb(76, 175, 79);
+}
+
+.button{
+    background-color: rgb(76, 175, 79);
+    color: rgb(255, 255, 255);
+    border-width: initial;
+    border-style: none;
+    border-color: initial;
+    border-image: initial;
+    padding: 10px 30px;
+    border-radius: 6px;
+}
+
+.hero-heading{
+        color: rgb(77, 77, 77);
+}
+.lol{
+    background-color: white;
+}
